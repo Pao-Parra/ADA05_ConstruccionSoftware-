@@ -12,3 +12,5 @@ Clase `GestorInventarioTest` con 3 pruebas JUnit 5 siguiendo AAA y FIRST.
 
 ## Documentación
 El Javadoc en HTML está en la carpeta `docs/`.
+
+file:///C:/Users/paola/OneDrive/Documents/5toSEMESTRE/CONSTRUCCION_SOFTWARE/ADA05/docs/package-summary.html 
